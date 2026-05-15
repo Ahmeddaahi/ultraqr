@@ -1,0 +1,12 @@
+'use client';
+
+import { JSON_LD } from '@/lib/seo';
+
+export default function JsonLd() {
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
+    />
+  );
+}
